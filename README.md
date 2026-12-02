@@ -22,6 +22,15 @@ and `solution/solution.py` that prints every number in the notes.
 | 3 AI servicing assistant | Build an LLM servicing assistant? | Token unit cost, weighted containment, payback, optimisation vs business value |
 | 4 Fraud threshold economics | Which threshold and which model? | Cost-weighted threshold, capacity constraint, serving cost, latency |
 
+## 3_coding_case_guide/
+A standalone prep guide for the Coding Case / Problem Solving round (`Capital_One_Coding_Case_Guide.docx`,
+with a PDF copy for reading on GitHub): the SOLVER method, clarifying questions, the business math and
+Python toolkits, six worked cases (Sammy's Sandwich Shop, virtual card numbers, cashback redesign,
+shipping, chatbot, auto loans), ten practice problems, a mock-interview scorecard and a 14-day plan.
+The code is in `cases/` and `practice/` (starter and solution versions, each with a built-in
+self-check), with CSVs in `data/` and Jupyter/Colab notebooks in `notebooks/`. Standard library only.
+See `3_coding_case_guide/README.md`.
+
 ## Requirements
 Python 3.9 or later and pytest (`python -m pip install pytest`). numpy is needed only to regenerate
 the Case 4 data (`data/make_data.py`); the CSV is already included.
