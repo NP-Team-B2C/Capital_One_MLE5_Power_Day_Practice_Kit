@@ -4,15 +4,25 @@ Prep guide and practice pack for the Power Day **Coding Case / Problem Solving**
 business case that mixes weighted averages, unit costs, revenue, profit and break-even with writing,
 reading and fixing code, handling new information, and a final recommendation.
 
+**Read the guide:** [PDF](Capital_One_Coding_Case_Guide.pdf) (opens here on GitHub) or
+[Word](Capital_One_Coding_Case_Guide.docx) (download).
+
 | File or folder | What it is |
 |---|---|
-| `Capital_One_Coding_Case_Guide.docx` | The full guide (142 pages). When Word asks to update fields on open, click Yes to refresh the contents page numbers. |
-| `Capital_One_Coding_Case_Guide.pdf` | The same guide, for reading directly on GitHub. |
-| `cases/starter/` | Six cases with `# TODO` gaps. Running a file prints a PASS / FAIL / TODO self-check; add `--run` to run the whole case. |
-| `cases/solutions/` | Full, tested solutions (the code shown in the guide). `--check` runs the self-check. |
-| `practice/starter/`, `practice/solutions/` | Ten practice problems (P1-P10) with tests. P7 is a bug hunt: fix `monthly_summary()` in place. |
-| `data/` | Every dataset as CSV. The same data is embedded in the code, so the files are optional. |
-| `notebooks/` | `Practice_Workbook.ipynb` (starters) and `Solutions.ipynb`. Open in Jupyter or Google Colab. |
+| [`Capital_One_Coding_Case_Guide.pdf`](Capital_One_Coding_Case_Guide.pdf) | The full guide (142 pages), for reading directly on GitHub. |
+| [`Capital_One_Coding_Case_Guide.docx`](Capital_One_Coding_Case_Guide.docx) | The same guide in Word. When Word asks to update fields on open, click Yes to refresh the contents page numbers. |
+| [`cases/starter/`](cases/starter/) | Six cases with `# TODO` gaps. Running a file prints a PASS / FAIL / TODO self-check; add `--run` to run the whole case. |
+| [`cases/solutions/`](cases/solutions/) | Full, tested solutions (the code shown in the guide). `--check` runs the self-check. |
+| [`practice/starter/`](practice/starter/), [`practice/solutions/`](practice/solutions/) | Ten practice problems (P1-P10) with tests. P7 is a bug hunt: fix `monthly_summary()` in place. |
+| [`data/`](data/) | Every dataset as CSV. The same data is embedded in the code, so the files are optional. |
+| [`notebooks/`](notebooks/) | `Practice_Workbook.ipynb` (starters) and `Solutions.ipynb`. Open in Jupyter or Google Colab. |
+
+## Where this fits in the kit
+
+Start here for the Coding Case round. Once you have worked through the guide's cases and practice
+problems, run the four mocks in [`../2_coding_cases/`](../2_coding_cases/) with a partner as timed dress
+rehearsals. Virtual cards, cash-back rewards and an AI assistant appear in both folders with different
+rules, data and numbers, so the mocks still give you fresh material.
 
 ## What the guide covers
 
@@ -30,7 +40,7 @@ reading and fixing code, handling new information, and a final recommendation.
 | 3 Cashback rewards redesign | 2% flat or 3%/1% categories? | Messy data, account P&L, weighted portfolio average, capped-rewards bug |
 | 4 Shipping cost | Cheapest carrier per order; volume discount; free shipping? | Constraints, ranked-penalty optimization, cost of lateness, lookup tables, break-even |
 | 5 Customer-service chatbot | Fix the routing code; is expanding the bot worth it? | Dry-run, rule order, security bug, break-even containment, build order (knapsack) |
-| 6 Auto loans | Which loans to fund with $150,000? | PD x LGD, break-even APR, dollar-weighted APR, greedy vs. exact selection |
+| 6 Auto loans | Which loans to fund with a fixed budget? | PD x LGD, break-even APR, dollar-weighted APR, greedy vs. exact selection |
 
 Practice problems: P1 the average-of-averages trap, P2 bakery unit cost with step costs,
 P3 vegan burger launch, P4 bus route levers, P5 yoga studio first month free, P6 ferry pricing with
