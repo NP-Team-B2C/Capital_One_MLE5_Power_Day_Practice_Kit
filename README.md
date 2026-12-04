@@ -1,8 +1,8 @@
-# Capital One MLE 5 Power Day: practice kit
+# Capital One MLE Power Day: practice kit
 
-Practice material for three Power Day rounds: the MLE 5 Agentic AI round, the Coding Case / Problem
+Practice material for three Power Day rounds: the MLE Agentic AI round, the Coding Case / Problem
 Solving round (the tech code-based case) and the Engineering Agentic Technical Interview. Folders 1 and 2
-are the companion to the MLE 5 interview guide (Chapters 8 and 9); folders 3 and 4 are standalone guides,
+are the companion to the MLE interview guide (Chapters 8 and 9); folders 3 and 4 are standalone guides,
 each with its own code. Everything here is synthetic practice material; none of it is Capital One code,
 data or interview content, except that Case 1 of the coding case guide builds on Capital One's public
 Sammy's Sandwich Shop practice case.
